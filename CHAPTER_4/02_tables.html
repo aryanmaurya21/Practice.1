@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - HTML Tutorial</title>
+    <style>
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading Styling */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table Heading */
+thead {
+    background-color: #e23744;
+    color: white;
+}
+
+th {
+    padding: 15px;
+    font-size: 18px;
+    text-align: left;
+}
+
+/* Table Data */
+td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Alternate Row Colors */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #ffe5e7;
+    transition: 0.3s;
+}
+
+/* Last Row Border */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <h1>Tables in HTML</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Aryan</td>
+                <td>Software Engineer</td>
+                <td>$70,000</td>
+            </tr>
+            <tr>
+                <td>Anamika</td>
+                <td>UX Designer</td>
+                <td>$65,000</td>
+            </tr>
+            <tr>
+                <td>Rohan</td>
+                <td>Data Analyst</td>
+                <td>$80,000</td>
+            </tr>
+            <tr>
+                <td>Vishal</td>
+                <td>Project Manager</td>
+                <td>$90,000</td>
+            </tr>
+            <tr>
+                <td>thank you</td>
+                <td colspan="2">for your interest</td>
+               
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelStud.com - Book your travel to Bali</title>
+    <style>
+
+       
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #caf0f8, #90e0ef, #48cae4);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+/* Form Design */
+form {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Heading */
+form::before {
+    content: "✈ TravelStud.com";
+    display: block;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+form::after {
+    content: "Book Your Dream Trip to Bali";
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Input Divisions */
+form div {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Input and Textarea */
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Focus Effect */
+input:focus,
+textarea:focus {
+    border-color: #0077b6;
+    box-shadow: 0 0 6px rgba(0, 119, 182, 0.2);
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Submit Button */
+button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+
+    background: #0077b6;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #023e8a;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    form {
+        padding: 25px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+   
+
+    <form action="">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+        </div>
+        <div>
+            <label for="age">Age:</label>
+            <input type="number" id="age" placeholder="Enter your age">
+        </div>
+        <div>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email">  
+        </div>
+        <div>
+            <label for="address">Address:</label>
+            <textarea name="Address" id="address" cols="20" rows="5" placeholder="Enter your address"></textarea>
+        </div>
+        <div>
+            <label for="gender">Gender:</label>
+            <br>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <br>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+        </div>
+        <label for="Destination">Destination:</label>
+        <select name="Destination" id="Destination">
+            <option value="Bali">Bali</option>
+            <option value="Paris">Paris</option>
+            <option value="New York">New York</option>
+            <option value="Tokyo">Tokyo</option>
+        </select>
+        <br>
+        <br>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+    
+</body>
+</html>
